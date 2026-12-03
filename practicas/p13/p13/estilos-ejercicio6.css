@@ -1,0 +1,78 @@
+/* Estilos del Menú de Otoño de la práctica 12 */
+* { box-sizing: border-box; }
+body {
+  font-family: Georgia, serif;
+  font-size: 100%;
+  line-height: 175%;
+  margin: 0 15%;
+  padding: 0 1.5rem 3rem;
+  background-color: hsl(180, 60%, 83%);
+  color: #30243a;
+}
+#header {
+  margin-top: 0;
+  padding: 2.5rem 1rem 1.5rem;
+  text-align: center;
+  background-color: rgba(255,255,255,.24);
+  border-bottom: 2px solid rgba(106, 37, 145, .25);
+  min-height: 190px;
+}
+#info { color: #176b68; }
+#info p { font-style: italic; color: #555; }
+h1 {
+  font: bold 1.7em Georgia, serif;
+  color: #70258b;
+  text-align: center;
+  text-shadow: .08em .08em .12em #aaa;
+}
+h2 {
+  font-size: 1em;
+  color: #b85b16;
+  text-transform: uppercase;
+  letter-spacing: .35em;
+  text-align: center;
+  border-bottom: 1px solid rgba(184,91,22,.35);
+  padding-bottom: .35em;
+}
+dt { font-weight: bold; color: #7b3e27; }
+strong { font-style: italic; color: #8d174b; }
+ul { list-style-type: none; margin: 0; padding: 0; }
+.price { font-family: Georgia,serif; font-style: italic; color: #5d6666; }
+p.warning, sup { font-size: small; color: #a11; }
+.label { font-weight: bold; font-variant: small-caps; font-style: normal; }
+h2 + p { text-align: center; font-style: italic; }
+a { color: #663399; text-decoration: none; }
+a:hover { text-decoration: underline; }
+#appetizers, #entrees, #toast, #dessert {
+  background: rgba(255,255,255,.22);
+  border-radius: 12px;
+  padding: .7rem 1.2rem;
+  margin: 1.2rem 0;
+}
+.p13-nav {
+  position: sticky; top: 0; z-index: 10;
+  background: #70258b; color: white;
+  padding: 7px; text-align: center;
+  font: 13px Arial,sans-serif;
+  border-radius: 0 0 9px 9px;
+}
+.p13-nav a { color: white; margin: 0 6px; font-weight: bold; }
+@media(max-width:700px) {
+  body { margin: 0 3%; padding: 0 .5rem 2rem; }
+  #header { padding: 2rem .5rem 1rem; }
+}
+
+/* EJERCICIO 6: tres imágenes de fondo en el encabezado.
+   Puntos morados a izquierda y derecha (repeat-y) y ganso al 90% abajo. */
+body {
+  background: hsl(180, 60%, 83%) url("images/blackgoose.png") no-repeat center 100px fixed;
+}
+#header {
+  min-height: 205px;
+  background:
+    url("images/purpledot.png") left top repeat-y,
+    url("images/purpledot.png") right top repeat-y,
+    url("images/gooseshadow.png") 90% bottom no-repeat,
+    rgba(255,255,255,.24);
+  border-bottom: 2px solid rgba(106, 37, 145, .25);
+}
