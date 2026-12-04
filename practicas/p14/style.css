@@ -1,0 +1,126 @@
+/* PRÁCTICA 14 - Modelo de caja y márgenes
+   Hoja de estilos externa para jenware.html
+   Paleta elegida: crema, azul petróleo, turquesa y coral.
+*/
+
+/* Estilos generales */
+body {
+    margin: 0;
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 100%;
+    color: #264653;
+    background: linear-gradient(to bottom, #E9C46A 0%, #FFF8E7 3%);
+    background-repeat: repeat-x;
+    background-color: #FFF8E7;
+}
+
+/* Estilos de enlace */
+a:link {
+    color: #D95D39;
+    text-decoration: none;
+    border-bottom: 1px dotted;
+    padding-bottom: 0.1em;
+}
+a:visited { color: #457B75; }
+a:focus, a:hover { color: #1D5D68; }
+a:active { color: #D95D39; }
+
+/* Introducción */
+#intro {
+    text-align: center;
+    margin-top: 2em;
+    margin-bottom: 1em;
+}
+#intro h1 { margin-bottom: 0; }
+#intro h2 {
+    margin-top: -10px;
+    font-size: 1.2em;
+    text-transform: uppercase;
+    letter-spacing: .2em;
+    color: #D95D39;
+}
+#intro p {
+    margin: 1em;
+    font-family: Georgia, "Times New Roman", Times, serif;
+    font-style: italic;
+}
+
+/* Navegación: se conserva sencilla como indica el contexto */
+#nav { background-color: #264653; }
+#nav ul { list-style: none; }
+#nav ul li {
+    font-weight: normal;
+    text-transform: uppercase;
+}
+#nav ul a:link, #nav ul a:visited { color: #FFF8E7; }
+#nav ul a:focus, #nav ul a:hover { color: #E9C46A; }
+#nav ul a:active { color: #D95D39; }
+
+/* Contenido principal */
+#content {
+    display: grid;
+    grid-template-columns: minmax(0, 2.2fr) minmax(230px, 1fr);
+    gap: 1em;
+    align-items: start;
+    padding: 0 1em;
+}
+
+/* Ejercicio 1 y 2: productos */
+#products {
+    box-sizing: border-box;
+    background-color: #FFFFFF;
+    padding: 1em;
+    margin: 1em;
+    border: 3px double #E9C46A;
+    line-height: 1.5em;
+}
+#products h2 {
+    font-size: 1.2em;
+    color: #457B75;
+    text-align: center;
+    text-transform: uppercase;
+}
+#products h3 {
+    margin-top: 2.5em;
+    font-size: 1em;
+    text-transform: uppercase;
+    color: #D95D39;
+    border-top: 1px solid;
+    border-left: 3px solid;
+    padding-left: 1em;
+}
+
+/* Ejercicio 1, 2 y 3: testimonios */
+#testimonials {
+    box-sizing: border-box;
+    background: #A8DADC url(images/ex-circle-corner.gif) no-repeat left top;
+    font-size: .875em;
+    line-height: 1.5;
+    color: #264653;
+    padding: 1em;
+    padding-left: 55px;
+    border-radius: 20px;
+    margin: 1em 10%;
+}
+#testimonials h2 {
+    font-size: 1em;
+    text-transform: uppercase;
+    color: #D95D39;
+    letter-spacing: 3px;
+}
+
+/* Detalles generales */
+em { color: #D95D39; }
+p#copyright {
+    color: #457B75;
+    font-size: .8em;
+    text-align: center;
+    grid-column: 1 / -1;
+}
+
+/* Adaptación para pantallas pequeñas */
+@media (max-width: 700px) {
+    #content { grid-template-columns: 1fr; }
+    #products { margin: 1em 0; }
+    #testimonials { margin: 1em 0; }
+}
